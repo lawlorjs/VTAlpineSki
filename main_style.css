@@ -1,0 +1,83 @@
+/* VT Alpine Ski Team: custom Weebly theme */
+html, body { margin: 0; padding: 0; }
+body {
+  background: #FAFAF7;
+  color: #1E1E1E;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a { color: #861F41; }
+a:hover { color: #5E1530; }
+img { max-width: 100%; }
+
+/* ---------- Header ---------- */
+#vt-header { background: #191919; border-top: 4px solid #E5751F; padding: 0 32px; position: relative; z-index: 10; }
+.vt-header-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; position: relative; }
+.vt-club-logo { position: absolute; top: 18px; right: 0; height: 84px; width: auto; display: block; }
+.vt-brand { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 22px 0 16px; text-align: center; }
+.vt-mark svg { display: block; }
+#vt-logo, #vt-logo a, #vt-logo span, #vt-logo .wsite-logo, #vt-logo #wsite-title {
+  font-family: "Barlow Condensed", sans-serif !important; font-weight: 800 !important; font-size: 30px !important;
+  letter-spacing: 2px !important; line-height: 1 !important; color: #FFFFFF !important; text-decoration: none !important;
+  text-transform: uppercase; text-align: center; margin: 0; padding: 0;
+}
+#vt-logo img { max-height: 56px; width: auto; display: block; margin: 0 auto; }
+.vt-tagline { font-size: 11px; letter-spacing: 4px; line-height: 1; color: #F0A868; text-transform: uppercase; }
+
+/* ---------- Navigation ({menu}) ---------- */
+#vt-nav { width: 100%; border-top: 1px solid rgba(255,255,255,0.10); }
+#vt-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 36px; }
+#vt-nav li { list-style: none; margin: 0; padding: 0; position: relative; }
+#vt-nav a, #vt-nav a.wsite-menu-item {
+  display: block; padding: 14px 0 12px; font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.3px;
+  color: #CFCFCF; text-decoration: none; border-bottom: 2px solid transparent;
+}
+#vt-nav a:hover { color: #FFFFFF; }
+#vt-nav li#active > a, #vt-nav li.wsite-menu-item-wrap.active > a, #vt-nav a.active { color: #FFFFFF; border-bottom-color: #E5751F; }
+#vt-nav .wsite-menu-wrap { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); z-index: 20; }
+#vt-nav .wsite-menu-wrap ul { display: block; background: #2A2A2A; min-width: 180px; padding: 6px 0; border-radius: 4px; }
+#vt-nav .wsite-menu-wrap a { padding: 10px 16px; border: 0; }
+
+/* ---------- Content ---------- */
+#vt-main { width: 100%; }
+#vt-content { max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; }
+#vt-content h2, .wsite-content-title { font-family: "Barlow Condensed", sans-serif; font-weight: 700; color: #1E1E1E; }
+.paragraph { font-size: 16px; line-height: 1.65; color: #3D3D3D; }
+.wsite-button, .wsite-button-inner { font-family: Inter, sans-serif; }
+.wsite-button { background: #861F41 !important; border-radius: 4px; }
+.wsite-button .wsite-button-inner { color: #FFFFFF !important; background: transparent !important; }
+
+/* Weebly native forms (alumni / sponsor forms) */
+.wsite-form-input, .wsite-form-field input, .wsite-form-field textarea, .wsite-form-field select {
+  font-family: Inter, sans-serif; font-size: 15px; padding: 10px 12px;
+  border: 1px solid #C9C6BE; border-radius: 4px; background: #FFFFFF; box-sizing: border-box;
+}
+
+/* ---------- Footer ---------- */
+#vt-footer { background: linear-gradient(180deg, #861F41 0%, #5E1530 100%); color: #FFFFFF; padding: 56px 32px 28px; }
+.vt-footer-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; }
+.vt-footer-brand { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.vt-footer-name { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 2px; line-height: 1; text-transform: uppercase; }
+.vt-footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; font-size: 14px; font-weight: 500; }
+.vt-footer-nav a { color: #F2D9E1; text-decoration: none; }
+.vt-footer-nav a:hover { color: #FFFFFF; }
+a.vt-insta { display: inline-flex; align-items: center; gap: 8px; color: #FFFFFF; font-weight: 600; font-size: 14px; text-decoration: none; padding: 9px 16px; border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; }
+a.vt-insta:hover { background: rgba(255,255,255,0.1); color: #FFFFFF; }
+.vt-footer-note { width: 100%; border-top: 1px solid rgba(255,255,255,0.18); padding-top: 18px; font-size: 13px; line-height: 1.6; color: #E8CBD5; }
+.vt-footer-weebly, .vt-footer-weebly a { font-size: 12px; color: #E8CBD5; }
+.vt-footer-weebly:empty { display: none; }
+
+/* ---------- Phones ---------- */
+@media (max-width: 760px) {
+  #vt-header, #vt-content, #vt-footer { padding-left: 18px; padding-right: 18px; }
+  #vt-nav ul { gap: 0 18px; }
+  #vt-nav a { padding: 10px 0 8px; }
+  .vt-brand { padding: 18px 0 12px; }
+  #vt-logo, #vt-logo a, #vt-logo span, #vt-logo #wsite-title { font-size: 24px !important; }
+  .vt-footer-nav { gap: 8px 18px; }
+  .vt-club-logo { top: 14px; height: 52px; }
+}
+
+@media (max-width: 600px) { .vt-club-logo { top: 10px; height: 36px; } }
